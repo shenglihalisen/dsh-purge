@@ -16,7 +16,7 @@
 
 1.7.26 修「仅思考响应」被误判为完成（新增续跑判定），并修正 NEXT 排除项、移动端须知与旧权限迁移边界。[发行说明](https://github.com/kingcharleslzy-ai/dsh-purge/releases/tag/v1.7.26)。
 
-**原项目与作者**：小杨 / YuJunZhiXue 是历史上游 dsh-purge 的作者署名。本仓库独立维护社区版，保留上游版权和 MIT 许可证。历史署名不代表对当前同名 GitHub 账号身份的核实。详见[署名记录](NOTICE.md)与[许可证](LICENSE)。
+**原项目与作者**：小杨 / YuJunZhiXue 是历史上游 dsh-purge 的作者署名。本仓库独立维护社区版，保留上游版权署名，本项目按 GPLNC-1.0（GPL-3.0 + No-Claude）授权。历史署名不代表对当前同名 GitHub 账号身份的核实。详见[署名记录](NOTICE.md)与[许可证](LICENSE)。
 
 [让 AI 安装或自己安装](#安装)
 
